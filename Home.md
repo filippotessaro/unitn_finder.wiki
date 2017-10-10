@@ -7,6 +7,7 @@ Welcome to the unitn_finder wiki!
 3) Trovato il professore ricercato fornisce nome, cognome, numero e posizione dell'ufficio, foto, mail, numero di telefono (se disponibile) e ruolo ricoperto. Fornisce inoltre il dipartimento di appartenenza.  
 
 Il sistema verrà usato principalmente dagli studenti che spesso non riescono a trovare l'ufficio dei professori che cercano e potranno così capire chi è il responsabile del loro corso di laurea, ecc.         
+
 User Stories:
 
 1) Come utente voglio essere in grado di trovare l'ufficio di un professore conoscendone nome e cognome.
