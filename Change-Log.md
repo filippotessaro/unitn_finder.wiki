@@ -10,4 +10,4 @@ Gli obiettivi della prima release:
 
 Gli obiettivi della seconda release:
 * Estendere entrambe le tipologie di ricerca agli altri dipartimenti della sede di Povo 
-* Trovare l’aula in cui il professore sta facendo lezione nel momento in cui si effettua la ricerca. Nel caso in cui non fosse a lezione verrà restituita la posizione dell’ufficio
+* Trovare l’aula in cui il professore sta tenendo una lezione nel momento in cui si effettua la ricerca. Nel caso in cui non fosse a lezione verrà restituita la posizione dell’ufficio
