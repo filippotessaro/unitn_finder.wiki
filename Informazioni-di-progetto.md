@@ -25,8 +25,8 @@ I mezzi di comunicazione per quanto riguarda il progetto concordati dai membri s
 ***
 **Tools di supporto**
 
-Automated Project Management: https://waffle.io/filippotessaro/unitn_finder
-Creazione mockup: Balsamiq Mockups 3
+* Automated Project Management: https://waffle.io/filippotessaro/unitn_finder
+* Creazione mockup: Balsamiq Mockups 3
 ***
 
 **Final Demo**
