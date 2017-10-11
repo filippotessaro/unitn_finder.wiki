@@ -21,6 +21,7 @@ I mezzi di comunicazione per quanto riguarda il progetto concordati dai membri s
 ***
 **Acceptance strategy**
 
+
 ***
 **Tools di supporto**
 
