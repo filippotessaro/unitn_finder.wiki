@@ -1,7 +1,7 @@
 **Prima release**
 
 Gli obiettivi della prima release:
-Ricercare un professore tramite nome e cognome
+* Ricercare un professore tramite nome e cognome
 * Ottenere dati relativi al professore ricercato come: mail, telefono, posizione ufficio. In particolare per i professori del DISI
 * Implementare la ricerca per ruolo individuando così la persona che ricopre quell’incarico all’interno del DISI (es. responsabile della didattica)
 * Ottenere dati statistici delle ricerche effettuate
