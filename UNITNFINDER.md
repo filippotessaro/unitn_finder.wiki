@@ -1,4 +1,4 @@
-UniTnFinder è una web application di localizzazione dei professori e di altre figure chiave all’interno degli spazi dell’università degli studi di Trento. Applicazione in fase di sviluppo dall’ottobre 2017.  Attualmente non è disponibile per nessuna piattaforma, ma nel dicembre 2017 ci sarà una release di una sua prima versione con funzionalità limitate. 
+UniTnFinder è una web application di localizzazione dei professori e di altre figure chiave all’interno degli spazi dell’università degli studi di Trento.  Applicazione in fase di sviluppo dall’ottobre 2017.  Attualmente non è disponibile per nessuna piattaforma, ma nel dicembre 2017 ci sarà una release di una sua prima versione con funzionalità limitate. 
 ***
 
 **L’idea**
