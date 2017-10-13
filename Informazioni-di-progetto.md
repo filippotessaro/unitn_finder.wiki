@@ -19,10 +19,6 @@ I mezzi di comunicazione per quanto riguarda il progetto concordati dai membri s
 * Weekly Scrum
 
 ***
-**Acceptance strategy**
-
-
-***
 **Tools di supporto**
 
 * Automated Project Management: https://waffle.io/filippotessaro/unitn_finder
