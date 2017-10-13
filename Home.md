@@ -8,7 +8,7 @@ L’applicazione è pensata per essere fruita principalmente dagli studenti, ma 
 ***
 **Come funziona**
 
-Il funzionamento dell’app è basato su una chat interattiva che si pone di essere il più user friendly possibile.  L’utente chiede le informazioni di cui ha bisogno e ricevere come risposta tutti i dati richiesti interagendo con il sistema.
+Il funzionamento dell’app è basato su una chat interattiva che si pone di essere il più user friendly possibile.  L’utente chiede le informazioni di cui ha bisogno e riceve come risposta tutti i dati richiesti interagendo con il sistema.
 ***
 **Caratteristiche**
 
