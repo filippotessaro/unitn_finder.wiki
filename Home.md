@@ -28,12 +28,12 @@ La web application è in via di sviluppo e verrà realizzata con la seguente met
 **Acceptance Strategy**
 
 Hai mai chiesto un appuntamento ad un professore? Quante volte la risposta è stata: "mi trovi nel mio ufficio"?
-Ma dove si trova il suo ufficio?? Con la nostra app puoi scoprirlo subito!!
+Ma dove si trova il suo ufficio?? Con la nostra app puoi scoprirlo subito!! Grazie ad una mappa chiara e intuitiva avrai tutte le indicazioni necessarie e personalizzate per singolo professore.
+
+Hai bisogno di ulteriori informazioni su un professore? Come la sua mail o il numero di telefono? Vuoi sapere che faccia ha un professore che conosci solo per nome e con cui devi parlare? La nostra app ti può dare tutte queste info senza che tu faccia alcuno sforzo.
+
+Stai cercando urgentemente un professore e non è nel suo ufficio? Trova subito in che aula sta facendo lezione e risolvi i tuoi problemi in un attimo.
 
 Hai mai avuto bisogno di parlare con il responsabile della didattica? O con il responsabile dei corsi?
 Chi sono? Dove li trovo? Ti sei mai fatto queste domande? Hai mai perso mezza giornata per non scoprire nulla?
 Allora la nostra app può risolvere i tuoi problemi in un attimo! Ricerca per ruolo e trova chi hai bisogno. Provala subito!
-
-Stai cercando urgentemente un professore e non è nel suo ufficio? Trova subito in che aula sta facendo lezione e risolvi i tuoi problemi in un attimo.
-
-Hai bisogno di ulteriori informazioni su un professore? Come la sua mail o il numero di telefono? Vuoi sapere che faccia ha un professore che conosci solo per nome e con cui devi parlare? La nostra app ti può dare tutte queste info senza che tu faccia alcuno sforzo.
