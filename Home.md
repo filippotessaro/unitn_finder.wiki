@@ -27,7 +27,7 @@ La web application è in via di sviluppo e verrà realizzata con la seguente met
 
 **Acceptance Strategy**
 
-Hai mai chiesto il ricevimento ad un professore? Quante volte la risposta è stata: "mi trovi nel mio ufficio"?
+Hai mai chiesto un appuntamento ad un professore? Quante volte la risposta è stata: "mi trovi nel mio ufficio"?
 Ma dove si trova il suo ufficio?? Con la nostra app puoi scoprirlo subito!!
 
 Hai mai avuto bisogno di parlare con il responsabile della didattica? O con il responsabile dei corsi?
