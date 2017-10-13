@@ -19,7 +19,10 @@ Inoltre è possibile ottenere i contatti di alcune figure chiave all’interno d
 
 **Caratteristiche tecniche** 
 
-La web application è in via di sviluppo e verrà realizzata con la seguente metodologia. Il front end consiste in una pagina HTML, che varierà dinamicamente il suo contenuto e sarà caricata su GitHub pages. Mentre, per quanto riguarda la parte di back end, verrano utilizzati servizi quali Node.js e Heroku. Verrà inoltre utilizzato un servizio di terze parti, in particolare, Dialogflow.
+La web application è in via di sviluppo e verrà realizzata con la seguente metodologia:
+* Il front end consiste in una pagina HTML dinamica , in hosting su GitHub pages e organizzata come una chat con un bot; 
+* Il back end verrà sviluppato in Node.js sfruttando il servizio di Heroku, la parte di database di MongoDB sarà invece affidata a Mongoose;
+* Verranno usate API esterne messe a disposizione da Dialogflow per implementare una chat più realistica con il bot.
 ***
 
 
