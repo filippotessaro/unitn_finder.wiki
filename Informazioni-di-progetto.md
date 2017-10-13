@@ -27,5 +27,7 @@ I mezzi di comunicazione per quanto riguarda il progetto concordati dai membri s
 
 **Final Demo**
 
+L'app permetterà di ricercare un professore all'interno del DISI, sia inserendo il suo nome e cognome sia ricercandolo per ruolo se questo ricopre un particolare ruolo all'interno della struttura.
+Nel momento della final demo queste funzionalità saranno disponibili solo per un numero limitato di professori poichè inizialmente useremo un database di proprietà e solo successivamente sfrutteremo il database di UniTn.
 
 ***
