@@ -28,6 +28,7 @@ La web application è in via di sviluppo e verrà realizzata con la seguente met
 **Acceptance Strategy**
 
 Hai mai chiesto un appuntamento ad un professore? Quante volte la risposta è stata: "mi trovi nel mio ufficio"?
+
 Ma dove si trova il suo ufficio?? Con la nostra app puoi scoprirlo subito!! Grazie ad una mappa chiara e intuitiva avrai tutte le indicazioni necessarie.
 
 Hai bisogno di ulteriori informazioni su un professore? Come la sua mail o il numero di telefono? Vuoi sapere che faccia ha un professore che conosci solo per nome e con cui devi parlare? La nostra app ti può dare tutte queste info senza che tu faccia alcuno sforzo.
