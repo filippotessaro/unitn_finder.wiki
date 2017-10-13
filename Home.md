@@ -35,3 +35,5 @@ Chi sono? Dove li trovo? Ti sei mai fatto queste domande? Hai mai perso mezza gi
 Allora la nostra app può risolvere i tuoi problemi in un attimo! Ricerca per ruolo e trova chi hai bisogno. Provala subito!
 
 Stai cercando urgentemente un professore e non è nel suo ufficio? Trova subito in che aula sta facendo lezione e risolvi i tuoi problemi in un attimo.
+
+Hai bisogno di ulteriori informazioni su un professore? Come la sua mail o il numero di telefono? Vuoi sapere che faccia ha un professore che conosci solo per nome e con cui devi parlare? La nostra app ti può dare tutte queste info senza che tu faccia alcuno sforzo.
