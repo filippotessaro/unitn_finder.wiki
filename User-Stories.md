@@ -8,6 +8,8 @@ Come utente:
 
 4) Se un professore in questo momento sta facendo lezione voglio che mi venga indicata l'aula in cui questo si trova.
 
-5) (Come utente voglio poter trovare tutti i professori appartenenti ad un dipartimento.)
+5) Come utente voglio poter trovare tutti i professori appartenenti ad un dipartimento.
+
+6) Come utente voglio vedere quali sono state le richieste più popolari del mese.
 ***
 Come amministratore: 
