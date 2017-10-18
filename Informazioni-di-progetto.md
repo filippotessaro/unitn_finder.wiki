@@ -11,6 +11,8 @@
 **Branching strategy**
 
 La braching strategy che il gruppo utilizza è: feature branching 
+
+![](https://wac-cdn.atlassian.com/dam/jcr:f78ecc23-1371-4ce9-b2c0-b7a9fe706b21/01.svg?cdnVersion=ht)
 ***
 **Mezzi di comunicazione tra membri**
 
