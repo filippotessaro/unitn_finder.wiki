@@ -13,5 +13,3 @@ Come utente:
 6) Come utente voglio poter trovare tutti i professori appartenenti ad un dipartimento.
 
 7) Come utente voglio vedere quali sono state le richieste più popolari del mese.
-***
-Come amministratore: 
