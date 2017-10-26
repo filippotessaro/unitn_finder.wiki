@@ -1,5 +1,5 @@
 Mockup
-https://drive.google.com/drive/folders/0B9m-5oLEOGKjamZERjMyb0k1b0U?usp=sharing
+https://drive.google.com/open?id=0B42yJI3i01PJVWUxc3VwMVlneDA
 
 * Home: pagina iniziale;
 * Search: esempio di ricerca, prima iterazione con il bot (ricerca di un professore);
