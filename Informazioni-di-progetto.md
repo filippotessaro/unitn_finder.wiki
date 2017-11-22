@@ -6,9 +6,9 @@ https://drive.google.com/open?id=0BwoO1Vs_8BzUWWV4cjFfemZPOWs
 **Componenti del gruppo**
 
 * Ametis Alessandro (inf-org) - Backend,
-* Baggetto Stefano (inf-org) - Reperimento dati, Database, Testing,
-* Bontorin Enrico, (inf-org) - Backend, Frontend,
-* Busato Luca (inf-org) - Reperimento dati, Testing,
+* Baggetto Stefano (inf-org) - Reperimento dati, Gestione Database, Testing,
+* Bontorin Enrico, (inf-org) - Backend, Frontend, Gestione Database,
+* Busato Luca (inf-org) - Reperimento dati, Gestione Waffle e task, Testing,
 * Scuccato Giacomo (inf-org) - DialogFlow, Backend,
 * Tessaro Filippo (inf-org) - Frontend
 
