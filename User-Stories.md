@@ -1,15 +1,9 @@
-Come utente:
-
-1) Come utente voglio essere in grado di trovare l'ufficio di un professore conoscendone nome e cognome.
-
-2) Come utente voglio trovare il responsabile del mio corso senza conoscerne il nome o cognome.
-
-3) Come utente voglio essere in grado di trovare la persona giusta per i miei bisogni, come ad esempio trovare con chi parlare se ho problemi con le tasse.
-
-4) Come utente inserendo il nome di un corso voglio trovare chi è il professore che tiene il corso.
-
-5) Se un professore in questo momento sta facendo lezione voglio che mi venga indicata l'aula in cui questo si trova.
-
-6) Come utente voglio poter trovare tutti i professori appartenenti ad un dipartimento.
-
-7) Come utente voglio vedere quali sono state le richieste più popolari del mese.
+UTENTE
+* Come utente voglio conoscere mail, telefono, corsi, ruoli, foto, numero dell'ufficio e posizione dell'ufficio di un professore conoscendone nome e cognome.
+* Come utente voglio trovare il responsabile di un ruolo conoscendo solo il ruolo.
+* Come utente voglio essere in grado di trovare un professore conoscendo solo il nome o il cognome, grazie ai suggerimenti automatici.
+* Come utente voglio poter ottenere dati specifici relativi ad un professore, come ad esempio mail, ufficio o numero di telefono.
+* Come utente voglio poter trovare tutti i professori appartenenti ad un dipartimento.
+* Come utente inserendo il nome di un corso voglio trovare chi è il professore che tiene il corso.
+* Come utente voglio ottenere la lista di tutti i corsi.
+* Come utente voglio ottenere la lista di tutti i ruoli.
