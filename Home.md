@@ -1,3 +1,5 @@
+
+
 UniTn Finder è una web application di localizzazione dei professori e di altre figure chiave all’interno degli spazi dell’università degli studi di Trento.  L'applicazione è in fase di sviluppo dall’ottobre 2017.  Attualmente non è disponibile per nessuna piattaforma, ma nel dicembre 2017 sarà disponibile la release di una sua prima versione con funzionalità limitate. 
 ***
 
@@ -20,9 +22,9 @@ Inoltre è possibile ottenere i contatti di alcune figure chiave all’interno d
 **Caratteristiche tecniche** 
 
 La web application è in via di sviluppo e verrà realizzata con la seguente metodologia:
-* Il front end consiste in una pagina HTML dinamica , in hosting su GitHub pages e organizzata come una chat con un bot; 
+* Il front end consiste in una pagina HTML dinamica , in hosting su Heroku e organizzata come una chat con un bot, si utilizzano framework come Angular js, Bootstrap e Jquery; 
 * Il back end verrà sviluppato in Node.js sfruttando il servizio di Heroku, la parte di database di MongoDB sarà invece affidata a Mongoose;
-* Verranno usate API esterne messe a disposizione da Dialogflow per implementare una chat più realistica con il bot.
+* Verranno usate API esterne messe a disposizione da Dialogflow per implementare una chat più realistica con il bot;
 ***
 
 **Acceptance Strategy**
