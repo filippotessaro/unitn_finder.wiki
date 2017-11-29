@@ -1,5 +1,5 @@
 UTENTE
-* Come utente voglio conoscere mail, telefono, corsi, ruoli, foto, numero dell'ufficio e posizione dell'ufficio di un professore conoscendone nome e cognome.
+* Come utente voglio conoscere mail, telefono, corsi, dipartimento, ruoli, foto professore, foto ufficio, numero dell'ufficio e posizione dell'ufficio di un professore conoscendone nome e cognome.
 * Come utente voglio trovare il responsabile di un ruolo conoscendo solo il ruolo.
 * Come utente voglio essere in grado di trovare un professore conoscendo solo il nome o il cognome, grazie ai suggerimenti automatici.
 * Come utente voglio poter ottenere dati specifici relativi ad un professore, come ad esempio mail, ufficio o numero di telefono.
