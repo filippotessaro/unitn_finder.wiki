@@ -1,6 +1,7 @@
 
 
-UniTn Finder è una web application di localizzazione dei professori e di altre figure chiave all’interno degli spazi dell’università degli studi di Trento.  L'applicazione è in fase di sviluppo dall’ottobre 2017.  Attualmente è stata rilasciata una prima release con funzionalità limitate.  
+UniTn Finder è una web application di localizzazione dei professori e di altre figure chiave all’interno degli spazi dell’università degli studi di Trento.  L'applicazione è in fase di sviluppo dall’ottobre 2017.  Attualmente è stata rilasciata una prima release con funzionalità limitate.
+Potete trovarla all'indirizzo: https://unitnfinder.herokuapp.com/
 ***
 
 **L’idea**
@@ -10,7 +11,7 @@ L’applicazione è pensata per essere fruita principalmente dagli studenti, ma 
 ***
 **Come funziona**
 
-Il funzionamento dell’app è basato su una chat interattiva che si pone di essere il più user friendly possibile.  L’utente chiede le informazioni di cui ha bisogno e riceve come risposta tutti i dati richiesti interagendo con il sistema.
+Il funzionamento dell’app è basato su una chat interattiva user friendly.  L’utente chiede le informazioni di cui ha bisogno e riceve come risposta tutti i dati richiesti interagendo con il sistema.
 ***
 **Caratteristiche**
 
