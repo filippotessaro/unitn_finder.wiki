@@ -39,7 +39,7 @@ I mezzi di comunicazione per quanto riguarda il progetto concordati dai membri s
 ***
 **API**
 
-* https://unitnfinder2.docs.apiary.io/# *
+* https://unitnfinder2.docs.apiary.io/#
 
 ***
 
