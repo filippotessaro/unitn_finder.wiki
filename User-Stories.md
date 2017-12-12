@@ -7,3 +7,5 @@ UTENTE
 * Come utente inserendo il nome di un corso voglio trovare chi è il professore che tiene il corso.
 * Come utente voglio ottenere la lista di tutti i corsi.
 * Come utente voglio ottenere la lista di tutti i ruoli.
+
+Per avere accesso a tutte le User Stories visitate: 
