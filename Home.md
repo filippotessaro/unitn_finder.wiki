@@ -47,7 +47,17 @@ Provala subito!
 **Questionario**
 
 Nel periodo dal 04-10-2017 al 17-10-2017 abbiamo somministrato un questionario tramite google form ad un campione di 83 persone, compresi alcuni professori e personale di segreteria.
-* La domanda era la seguente:
-* La nostra idea è quella di realizzare un'applicazione web che permetta agli studenti (ma non solo) di rintracciare professori o membri del personale dei quali si ha bisogno (es. il responsabile della didattica o qualcuno che svolge un particolare ruolo) all'interno delle strutture universitarie. La web application andrà fornire contatti, posizione dell'ufficio e molte altre informazioni utili. Vi sembra interessante? La usereste?
-* Alla fine del periodo di somministrazione abbiamo analizzato le risposte che ci sono state fornite.
+
+La domanda era la seguente:
+
+La nostra idea è quella di realizzare un'applicazione web che permetta agli studenti (ma non solo) di rintracciare professori o membri del personale dei quali si ha bisogno (es. il responsabile della didattica o qualcuno che svolge un particolare ruolo) all'interno delle strutture universitarie. La web application andrà fornire contatti, posizione dell'ufficio e molte altre informazioni utili. Vi sembra interessante? La usereste?
+Alla fine del periodo di somministrazione abbiamo analizzato le risposte che ci sono state fornite.
+
+![](https://lh6.googleusercontent.com/GLWYtALekiUrpKDaETkLB5BpyuIgpzCrToa8GqMPmJ9iJZghrgnwDMYBsbrFJaHQBRB_Pihk-b8t31W5gX2z=w1366-h636)
+
+Nonostante la maggioranza degli intervistati trovasse la nostra idea molto utile, abbiamo deciso di andare più a fondo e chiedere la loro esperienza nella ricerca di una persona dell’università, che si tratti semplicemente di un professore per un colloquio oppure di una figura avente un ruolo chiave all’interno del dipartimento. Le risposte sono state quantomeno interessanti.
+
+Abbiamo infatti scoperto che, molti di coloro che hanno trovato l’idea utile hanno anche avuto delle difficoltà all’interno di UniTn. Dai problemi più semplici come “dove posso trovare l’ufficio del professore a cui ho chiesto un colloquio?”, ai più complessi: “chi è il responsabile del mio corso di studi?”. Mentre la maggior parte di coloro che non hanno trovato utile la nostra applicazione non hanno per ora avuto problemi di questo genere.
+
+Infine abbiamo aggiunto una sezione di suggerimenti e proposte nella quale abbiamo trovato l’indicazione di aggiungere ulteriori informazioni relative ai professori ricercati (es mappa e corsi) ed anche alcuni apprezzamenti supplementari alla nostra idea.
 
