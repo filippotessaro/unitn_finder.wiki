@@ -20,4 +20,4 @@ Se invece si ricerca un determinato dato specificando nome e cognome di un profe
 Gli obiettivi della seconda release:
 * Estendere la ricerca agli altri dipartimenti della sede di Povo.
 * Trovare l’aula in cui il professore sta tenendo una lezione nel momento in cui si effettua la ricerca. Nel caso in cui non fosse a lezione verrà restituita la posizione dell’ufficio.
-* Mostrare statistiche
+* Mostrare statistiche su quale è stato il professore più ricercato, su quale è stata la ricerca più frequente, ecc.
