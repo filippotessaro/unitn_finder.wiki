@@ -35,6 +35,12 @@ I mezzi di comunicazione per quanto riguarda il progetto concordati dai membri s
 
 * Automated Project Management: https://waffle.io/filippotessaro/unitn_finder
 * Creazione mockup: Balsamiq Mockups 3
+
+***
+**API**
+
+* https://unitnfinder2.docs.apiary.io/# *
+
 ***
 
 **Final Demo**
