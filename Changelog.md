@@ -3,7 +3,7 @@
 Gli obiettivi della prima release:
 * Inserendo il nome o il cognome di un professore, il bot restituisce tutte le possibili corrispondenze e di ogni professore restituisce Nome, Cognome, Corsi tenuti e Ruoli ricoperti. La combinazione nome-cognome è cliccabile per ottenere maggiori informazioni.
 Se il risultato è unico il bot restituisce tutti i dati corrispondenti al singolo professore.
-* Inserendo nome e cognome di un professore il bot restituisce tutte le informazioni sul professore ricercato, in particolare:nome, cognome, numero di telefono, mail, ufficio e cartina del piano dell'ufficio, dipartimento, ruoli, corsi, foto del prof.
+* Inserendo nome e cognome di un professore il bot restituisce tutte le informazioni sul professore ricercato, in particolare: nome, cognome, numero di telefono, mail, ufficio e cartina del piano dell'ufficio, dipartimento, ruoli, corsi, foto del prof.
 * Inserendo il nome di un corso o il suo codice il bot restituisce i professori che tengono il corso specificando per ognuno: nome, cognome e mail. La combinazione nome-cognome è cliccabile per ottenere maggiori informazioni.
 Nel caso in cui il corso sia tenuto da un singolo professore il bot restituisce tutte le info relative al professore.
 * Cercando un ruolo il bot restituisce i professori che ricoprono tale ruolo specificando per ognuno: nome, cognome e mail. La combinazione nome-cognome è cliccabile per ottenere maggiori informazioni.
@@ -18,5 +18,5 @@ Se invece si ricerca un determinato dato specificando nome e cognome di un profe
 **Seconda release**
 
 Gli obiettivi della seconda release:
-* Estendere entrambe le tipologie di ricerca agli altri dipartimenti della sede di Povo 
-* Trovare l’aula in cui il professore sta tenendo una lezione nel momento in cui si effettua la ricerca. Nel caso in cui non fosse a lezione verrà restituita la posizione dell’ufficio
+* Estendere la ricerca agli altri dipartimenti della sede di Povo.
+* Trovare l’aula in cui il professore sta tenendo una lezione nel momento in cui si effettua la ricerca. Nel caso in cui non fosse a lezione verrà restituita la posizione dell’ufficio.
