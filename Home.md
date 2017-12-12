@@ -53,7 +53,7 @@ La domanda era la seguente:
 La nostra idea è quella di realizzare un'applicazione web che permetta agli studenti (ma non solo) di rintracciare professori o membri del personale dei quali si ha bisogno (es. il responsabile della didattica o qualcuno che svolge un particolare ruolo) all'interno delle strutture universitarie. La web application andrà fornire contatti, posizione dell'ufficio e molte altre informazioni utili. Vi sembra interessante? La usereste?
 Alla fine del periodo di somministrazione abbiamo analizzato le risposte che ci sono state fornite.
 
-![](https://lh6.googleusercontent.com/GLWYtALekiUrpKDaETkLB5BpyuIgpzCrToa8GqMPmJ9iJZghrgnwDMYBsbrFJaHQBRB_Pihk-b8t31W5gX2z=w1366-h636)
+![](https://github.com/filippotessaro/unitn_finder/blob/master/public/images/Questionario.PNG)
 
 Nonostante la maggioranza degli intervistati trovasse la nostra idea molto utile, abbiamo deciso di andare più a fondo e chiedere la loro esperienza nella ricerca di una persona dell’università, che si tratti semplicemente di un professore per un colloquio oppure di una figura avente un ruolo chiave all’interno del dipartimento. Le risposte sono state quantomeno interessanti.
 
