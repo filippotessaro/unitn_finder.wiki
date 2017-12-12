@@ -47,7 +47,7 @@ Provala subito!
 **Questionario**
 
 Nel periodo dal 04-10-2017 al 17-10-2017 abbiamo somministrato un questionario tramite google form ad un campione di 83 persone, compresi alcuni professori e personale di segreteria.
-*La domanda era la seguente:
-*La nostra idea è quella di realizzare un'applicazione web che permetta agli studenti (ma non solo) di rintracciare professori o membri del personale dei quali si ha bisogno (es. il responsabile della didattica o qualcuno che svolge un particolare ruolo) all'interno delle strutture universitarie. La web application andrà fornire contatti, posizione dell'ufficio e molte altre informazioni utili. Vi sembra interessante? La usereste?
-*Alla fine del periodo di somministrazione abbiamo analizzato le risposte che ci sono state fornite.
+* La domanda era la seguente:
+* La nostra idea è quella di realizzare un'applicazione web che permetta agli studenti (ma non solo) di rintracciare professori o membri del personale dei quali si ha bisogno (es. il responsabile della didattica o qualcuno che svolge un particolare ruolo) all'interno delle strutture universitarie. La web application andrà fornire contatti, posizione dell'ufficio e molte altre informazioni utili. Vi sembra interessante? La usereste?
+* Alla fine del periodo di somministrazione abbiamo analizzato le risposte che ci sono state fornite.
 
