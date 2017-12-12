@@ -8,4 +8,4 @@ UTENTE
 * Come utente voglio ottenere la lista di tutti i corsi.
 * Come utente voglio ottenere la lista di tutti i ruoli.
 
-Per avere accesso a tutte le User Stories visitate: https://waffle.io/filippotessaro/unitn_finder
+Per avere accesso a tutte le User Stories con relativi How To Demo visitate: https://waffle.io/filippotessaro/unitn_finder
